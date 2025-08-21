@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; background: #FFF7FB; font-family: Kanit, Prompt, Noto Sans Thai, system-ui, Roboto, sans-serif; }
+button { font-family: inherit; }
